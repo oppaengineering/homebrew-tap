@@ -17,6 +17,7 @@ cask "beam" do
   depends_on macos: ">= :ventura"
 
   app "Beam.app"
+  binary "#{appdir}/Beam.app/Contents/MacOS/beam"
 
   zap trash: [
     "~/Library/Application Support/com.oppaengineering.beam",

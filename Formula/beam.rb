@@ -1,9 +1,9 @@
 class Beam < Formula
   desc "Fast direct file transfer and real-time folder sync across devices"
   homepage "https://beam.oppa.sh"
-  url "https://downloads.beam.oppa.sh/v2.2.0/Beam-v2.2.0-Linux-x86_64.tar.gz"
-  version "2.2.0"
-  sha256 "813bc0dce317b5ede5029cd97060cfcafbb380cacf16f70d743ab83e76dffa7d"
+  url "https://downloads.beam.oppa.sh/v2.3.0/Beam-v2.3.0-Linux-x86_64.tar.gz"
+  version "2.3.0"
+  sha256 "8e630ad030d1dc3a6e6df50029bf9f5487c5bb5cff52a5de79c0f906f15ee8c0"
   license :cannot_represent
 
   depends_on :linux

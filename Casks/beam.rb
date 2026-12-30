@@ -1,6 +1,6 @@
 cask "beam" do
-  version "2.1.0"
-  sha256 "b95d34d0ffacf7d730f8ed0cfa54b4b8b262494104ed157e331311d373ad6797"
+  version "2.2.0"
+  sha256 "5e208fe562ff4bccd5d3b034aace060584f3adaba5f1587b25f62f4702ed6be0"
 
   url "https://downloads.beam.oppa.sh/v#{version}/Beam-v#{version}-macOS-universal.dmg"
   name "Beam"

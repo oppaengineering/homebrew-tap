@@ -1,3 +1,4 @@
+# Template rendered into oppaengineering/homebrew-tap on release tags.
 class Beam < Formula
   desc "Fast direct file transfer and real-time folder sync across devices"
   homepage "https://beam.oppa.sh"

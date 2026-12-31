@@ -1,3 +1,4 @@
+# Template rendered into oppaengineering/homebrew-tap on release tags.
 cask "beam" do
   version "2.6.0"
   sha256 "92badbe7edc7ac5c8c959b514ad7749e25b636748cc2e589ed1ca469c2f867c8"

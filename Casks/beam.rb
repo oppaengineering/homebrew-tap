@@ -1,7 +1,7 @@
 # Template rendered into oppaengineering/homebrew-tap on release tags.
 cask "beam" do
-  version "2.6.0"
-  sha256 "92badbe7edc7ac5c8c959b514ad7749e25b636748cc2e589ed1ca469c2f867c8"
+  version "2.6.1"
+  sha256 "8622ce9004a6d8b9335e67b29f42197a001a2c23fe4d9fa95151af7c071c0104"
 
   url "https://downloads.beam.oppa.sh/v#{version}/Beam-v#{version}-macOS-universal.dmg"
   name "Beam"

@@ -1,7 +1,7 @@
 # Template rendered into oppaengineering/homebrew-tap on release tags.
 cask "zeln" do
-  version "3.0.0"
-  sha256 "0e27fb9667957ab5c175d9cb59dafa717d88468a22315fbabc348c1dd67e577e"
+  version "3.0.1"
+  sha256 "a8410e33bdb7e0d6f5427904788e49cdbae631821037debca73f04f6d6f82d67"
 
   url "https://downloads.zeln.oppa.sh/v#{version}/Zeln-v#{version}-macOS-universal.dmg"
   name "Zeln"

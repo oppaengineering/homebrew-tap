@@ -2,9 +2,9 @@
 class Zeln < Formula
   desc "Fast direct file transfer and real-time folder sync across devices"
   homepage "https://zeln.org"
-  url "https://downloads.zeln.oppa.sh/v3.0.0/Zeln-v3.0.0-Linux-x86_64.tar.gz"
-  version "3.0.0"
-  sha256 "d5cd35f402a3c29e42c3451ffefc059964163e427363e4fa9cd534eeef635b2d"
+  url "https://downloads.zeln.oppa.sh/v3.0.1/Zeln-v3.0.1-Linux-x86_64.tar.gz"
+  version "3.0.1"
+  sha256 "3b68b239e01a7574109ae8a5f9b3af71907455cd47f2d5b10fd76b905f36f301"
   license :cannot_represent
 
   depends_on :linux
